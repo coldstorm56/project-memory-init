@@ -44,3 +44,9 @@ INTRODUCTION.md             面向使用者的结构化介绍
 references/structure.md     项目记忆文件职责
 references/interactions.md  新手与远端用户的引导示例
 ```
+
+## 许可证
+
+本项目采用 [MIT 许可证](LICENSE)。版权署名：2026 coldstorm56。
+
+允许使用、修改、分发和商用；分发时须保留版权与许可声明。完整授权条件及免责声明以 LICENSE 中的英文原文为准。
