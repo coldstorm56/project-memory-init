@@ -8,6 +8,20 @@
 
 ## 复制给智能体安装
 
+国内用户可优先使用 [Gitee 镜像](https://gitee.com/cikezj/project-memory-init)，[GitHub 主仓库](https://github.com/coldstorm56/project-memory-init) 保留作为另一入口。
+
+### 国内安装话术
+
+```text
+请从 https://gitee.com/cikezj/project-memory-init 安装 project-memory-init 技能。
+先通过 Git 克隆 https://gitee.com/cikezj/project-memory-init.git 到临时目录；如果不能使用 Git，再尝试下载 https://gitee.com/cikezj/project-memory-init/repository/archive/main.zip 。不要使用只支持 GitHub 地址的安装器直接解析 Gitee 地址。
+读取 SKILL.md，将技能文件完整放到你支持的用户级技能目录中的 project-memory-init 文件夹，确保 SKILL.md 在根目录，保留 references、INTRODUCTION.md 和 LICENSE，不复制 .git。已有同名技能时先比较并保留自定义内容，不直接覆盖。
+检查引用文件完整性，确认是否需要新会话或重启才能发现技能。生效后使用 project-memory-init 开始管理当前项目；目录不明确时先询问。默认本地初始化，不自动提交或上传代码。
+下载或安装受阻时如实说明原因；不支持技能机制或本地文件操作时，不要声称安装成功。
+```
+
+### GitHub 安装话术
+
 ```text
 请从 https://github.com/coldstorm56/project-memory-init 安装 project-memory-init 技能到你的用户级技能目录。
 先读取仓库中的 SKILL.md 及其引用文件，确认它适用于你的技能机制。若你是 Codex，优先使用内置 skill-installer，仓库为 coldstorm56/project-memory-init，技能路径为 .，安装名为 project-memory-init；若没有安装器，则将仓库中的技能文件完整放入用户技能目录下的 project-memory-init 文件夹，确保 SKILL.md 位于该文件夹根目录。
